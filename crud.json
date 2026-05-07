@@ -1,0 +1,63 @@
+{
+  "key": "group_usuarios",
+  "title": "Dados do Usuário",
+  "fields": [
+    {
+      "key": "field_nome",
+      "label": "Nome",
+      "name": "nome",
+      "type": "text",
+      "required": 1
+    },
+    {
+      "key": "field_email",
+      "label": "Email",
+      "name": "email",
+      "type": "email",
+      "required": 1
+    },
+    {
+      "key": "field_senha",
+      "label": "Senha",
+      "name": "senha",
+      "type": "password",
+      "required": 1
+    },
+    {
+      "key": "field_cpf",
+      "label": "CPF",
+      "name": "cpf",
+      "type": "text",
+      "required": 1
+    },
+    {
+      "key": "field_data_nascimento",
+      "label": "Data de Nascimento",
+      "name": "data_nascimento",
+      "type": "date_picker",
+      "display_format": "d/m/Y",
+      "return_format": "Y-m-d",
+      "required": 1
+    },
+    {
+      "key": "field_foto",
+      "label": "Foto",
+      "name": "foto",
+      "type": "image",
+      "return_format": "url",
+      "required": 0
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "post_type",
+        "operator": "==",
+        "value": "usuarios"
+      }
+    ]
+  ],
+  "position": "normal",
+  "style": "default",
+  "active": true
+}

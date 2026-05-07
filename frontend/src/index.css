@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --text: #F5F4F6;
+  --text-2: #a3a3a3;
+  --sidebar-color: #151517;
+  --bg-main: #1B1B1D;
+  --bg-secondary: #1f1f1f;
+  --yellow-color: #DBFE7C;
+  --border-radius: 30px;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text);
+  font-size: 1rem;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  outline: none;
+  background: none;
+  box-shadow: none;
+  border: 0;
+}

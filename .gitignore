@@ -1,0 +1,15 @@
+backend/wp-content/plugins/akismet
+backend/wp-content/uploadsnode_modules
+.env
+dist
+
+# wordpress
+backend/wp-content/plugins/advanced-custom-fields
+
+# mac/linux
+.DS_Store
+
+# logs
+*.lognode_modules
+.env
+dist

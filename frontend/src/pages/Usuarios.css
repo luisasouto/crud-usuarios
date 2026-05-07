@@ -1,0 +1,166 @@
+.usuarios {
+    width: 100%;
+    padding: 20px;
+}
+
+.usuarios__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.usuarios__title {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
+
+.usuarios__content {
+    border-radius: var(--border-radius);
+}
+
+.usuarios__description,
+.usuarios__feedback {
+    color: var(--text-2);
+}
+
+.usuarios__feedback {
+    padding: 18px 0;
+}
+
+.usuarios__list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.usuario-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--bg-secondary);
+    border: 1px solid #2a2a2a;
+    border-radius: 20px;
+    padding: 18px 22px;
+}
+
+.usuario-card__main {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-width: 0;
+}
+
+.usuario-card__avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 52px;
+    width: 52px;
+    height: 52px;
+    overflow: hidden;
+    border: 1px solid #343434;
+    border-radius: 14px;
+    background-color: var(--yellow-color);
+}
+
+.usuario-card__avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.usuario-card__info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.usuario-card__info h2 {
+    font-size: 	1.25rem;
+}
+
+.usuario-card__actions {
+    display: flex;
+    gap: 10px;
+}
+
+.usuario-card__button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid;
+    border-radius: 8px;
+    width: 40px;
+    height: 40px;
+
+    ion-icon {
+        font-size: 1.3125rem;
+    }
+
+    &.edit {
+        border-color: var(--yellow-color);
+
+        ion-icon {
+            color: var(--yellow-color);
+        }
+    }
+
+    &.delete {
+        border-color: #e33e3e;
+
+        ion-icon {
+            color: #e33e3e;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .usuarios {
+        padding: 18px 14px;
+    }
+
+    .usuarios__header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+        margin-bottom: 22px;
+    }
+
+    .usuarios__title {
+        font-size: 1.75rem;
+    }
+
+    .usuarios__list {
+        gap: 14px;
+    }
+
+    .usuario-card {
+        align-items: flex-start;
+        gap: 16px;
+        border-radius: 16px;
+        padding: 16px;
+    }
+
+    .usuario-card__avatar {
+        margin-bottom: 8px;
+    }
+
+    .usuario-card__main {
+        display: block;
+    }
+
+    .usuario-card__info {
+        min-width: 0;
+    }
+
+    .usuario-card__actions {
+        flex-shrink: 0;
+    }
+
+    .usuario-card__button {
+        width: 44px;
+        height: 44px;
+    }
+}
